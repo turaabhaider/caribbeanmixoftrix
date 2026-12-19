@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f8f3e9;
+  color: #25251f;
+  font-family: "DM Sans", sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #f8f3e9;
+  color: #25251f;
+}
+
+::selection {
+  background-color: #123d32;
+  color: #fffdf7;
+}
